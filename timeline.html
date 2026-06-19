@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История Вселенной | Universe X</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        .timeline-container{
+            width:90%;
+            max-width:1200px;
+            margin:80px auto;
+            position:relative;
+        }
+
+        .timeline-container::before{
+            content:"";
+            position:absolute;
+            left:50%;
+            top:0;
+            width:4px;
+            height:100%;
+            background:linear-gradient(to bottom,#4ecbff,#ffffff,#4ecbff);
+            transform:translateX(-50%);
+            box-shadow:0 0 15px rgba(100,200,255,.5);
+        }
+
+        .timeline-item{
+            width:50%;
+            padding:20px 40px;
+            position:relative;
+            box-sizing:border-box;
+        }
+
+        .timeline-item:nth-child(odd){
+            left:0;
+            text-align:right;
+        }
+
+        .timeline-item:nth-child(even){
+            left:50%;
+            text-align:left;
+        }
+
+        .timeline-content{
+            background:rgba(255,255,255,.05);
+            border:1px solid rgba(120,180,255,.2);
+            border-radius:20px;
+            padding:25px;
+            backdrop-filter:blur(10px);
+            transition:.4s;
+        }
+
+        .timeline-content:hover{
+            transform:scale(1.03);
+            box-shadow:0 0 25px rgba(100,200,255,.3);
+        }
+
+        .timeline-item::after{
+            content:"";
+            position:absolute;
+            top:40px;
+            width:18px;
+            height:18px;
+            background:#7fdfff;
+            border-radius:50%;
+            box-shadow:0 0 20px #7fdfff;
+        }
+
+        .timeline-item:nth-child(odd)::after{
+            right:-11px;
+        }
+
+        .timeline-item:nth-child(even)::after{
+            left:-7px;
+        }
+
+        .timeline-content h2{
+            color:#8fd8ff;
+            margin-bottom:12px;
+            font-size:28px;
+        }
+
+        .timeline-content p{
+            color:#ddd;
+            line-height:1.7;
+        }
+
+        .future-box{
+            width:90%;
+            max-width:1000px;
+            margin:80px auto;
+            padding:35px;
+            text-align:center;
+            background:rgba(255,255,255,.05);
+            border-radius:20px;
+            border:1px solid rgba(255,255,255,.1);
+        }
+
+        .future-box h2{
+            color:#8fd8ff;
+            margin-bottom:20px;
+        }
+
+        .future-box p{
+            color:#ddd;
+            line-height:1.8;
+            font-size:17px;
+        }
+
+        @media(max-width:900px){
+
+            .timeline-container::before{
+                left:20px;
+            }
+
+            .timeline-item{
+                width:100%;
+                left:0 !important;
+                text-align:left !important;
+                padding-left:60px;
+                padding-right:10px;
+            }
+
+            .timeline-item::after{
+                left:11px !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div id="stars"></div>
+
+<nav class="navbar">
+
+    <div class="logo">🌌 Universe X</div>
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="stars.html">Звёзды</a></li>
+        <li><a href="galaxies.html">Галактики</a></li>
+        <li><a href="blackholes.html">Чёрные дыры</a></li>
+        <li><a href="timeline.html">История</a></li>
+    </ul>
+
+</nav>
+
+<header class="hero" style="min-height:60vh;">
+    <div class="hero-content">
+        <h1>⏳ ИСТОРИЯ ВСЕЛЕННОЙ</h1>
+        <p>
+            Совершите путешествие длиной почти 14 миллиардов лет —
+            от рождения пространства и времени до будущего космоса.
+        </p>
+    </div>
+</header>
+
+<section class="timeline-container">
+
+    <div class="timeline-item">
+        <div class="timeline-content">
+            <h2>💥 13,8 млрд лет назад</h2>
+            <p>
+                Большой взрыв — момент, с которого началось расширение Вселенной.
+                Появились пространство, время и первые элементарные частицы.
+            </p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-content">
+            <h2>⭐ Первые звёзды</h2>
+            <p>
+                Через сотни миллионов лет после Большого взрыва начали формироваться
+                первые звёзды и древнейшие галактики.
+            </p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-content">
+            <h2>🌌 Образование Млечного Пути</h2>
+            <p>
+                Наша галактика постепенно формировалась благодаря слияниям
+                небольших протогалактик.
+            </p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-content">
+            <h2>☀️ Рождение Солнца</h2>
+            <p>
+                Около 4,6 миллиарда лет назад из огромного облака газа и пыли
+                образовалось наше Солнце.
+            </p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-content">
+            <h2>🌍 Появление Земли</h2>
+            <p>
+                Из вещества протопланетного диска сформировалась Земля —
+                будущий дом для миллионов видов живых существ.
+            </p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-content">
+            <h2>🦠 Зарождение жизни</h2>
+            <p>
+                Первые простейшие формы жизни появились в древних океанах
+                примерно 3,5–4 миллиарда лет назад.
+            </p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-content">
+            <h2>🧑‍🚀 Эпоха человечества</h2>
+            <p>
+                Человечество начинает исследовать космос, создаёт телескопы,
+                запускает спутники и отправляет миссии к другим планетам.
+            </p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-content">
+            <h2>🚀 Будущее</h2>
+            <p>
+                Возможно, в будущем люди построят базы на Луне и Марсе,
+                а затем отправятся к далёким звёздам.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<section class="future-box">
+
+    <h2>🔮 Что ждёт Вселенную?</h2>
+
+    <p>
+        Учёные рассматривают несколько сценариев будущего: бесконечное расширение,
+        постепенное угасание звёзд и медленное охлаждение космоса. Независимо от того,
+        какой вариант окажется верным, Вселенная ещё хранит бесчисленное количество тайн,
+        которые только предстоит открыть.
+    </p>
+
+</section>
+
+<section class="quote">
+
+    <div class="quote-box">
+
+        <h2>✨ Космический факт</h2>
+
+        <p id="factText">
+            Если представить возраст Вселенной как один календарный год, то человечество появилось бы лишь за несколько последних минут 31 декабря.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>🌌 Universe X</h3>
+
+    <p>
+        От Большого взрыва до далёкого будущего — история Вселенной продолжается.
+    </p>
+
+    <p>
+        © 2026 Universe X Project
+    </p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

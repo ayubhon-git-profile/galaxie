@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галактики | Universe X</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        .galaxy-grid{
+            width:90%;
+            max-width:1500px;
+            margin:50px auto;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:30px;
+        }
+
+        .galaxy-card{
+            position:relative;
+            overflow:hidden;
+            border-radius:22px;
+            background:rgba(255,255,255,.05);
+            border:1px solid rgba(120,180,255,.15);
+            backdrop-filter:blur(8px);
+            transition:.45s;
+        }
+
+        .galaxy-card:hover{
+            transform:translateY(-10px) scale(1.02);
+            box-shadow:0 0 30px rgba(100,180,255,.35);
+        }
+
+        .galaxy-image{
+            height:230px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:95px;
+            background:linear-gradient(135deg,#050814,#121f3f);
+        }
+
+        .galaxy-info{
+            padding:25px;
+        }
+
+        .galaxy-info h3{
+            color:#8fd8ff;
+            font-size:30px;
+            margin-bottom:12px;
+        }
+
+        .galaxy-info p{
+            color:#ddd;
+            line-height:1.7;
+            margin:10px 0;
+        }
+
+        .galaxy-tag{
+            display:inline-block;
+            margin-top:10px;
+            padding:8px 16px;
+            border-radius:20px;
+            background:rgba(143,216,255,.15);
+            color:#8fd8ff;
+            font-size:14px;
+        }
+
+        .facts-section{
+            width:90%;
+            max-width:1300px;
+            margin:80px auto;
+        }
+
+        .facts-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+            gap:22px;
+            margin-top:30px;
+        }
+
+        .fact-card{
+            background:rgba(255,255,255,.05);
+            border:1px solid rgba(255,255,255,.1);
+            border-radius:18px;
+            padding:25px;
+            text-align:center;
+            transition:.35s;
+        }
+
+        .fact-card:hover{
+            transform:translateY(-6px);
+            box-shadow:0 0 20px rgba(150,200,255,.2);
+        }
+
+        .fact-icon{
+            font-size:55px;
+            margin-bottom:15px;
+        }
+
+        .fact-card h3{
+            color:#8fd8ff;
+            margin-bottom:10px;
+        }
+
+        .fact-card p{
+            color:#ddd;
+            line-height:1.6;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div id="stars"></div>
+
+<nav class="navbar">
+    <div class="logo">🌌 Universe X</div>
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="stars.html">Звёзды</a></li>
+        <li><a href="galaxies.html">Галактики</a></li>
+        <li><a href="blackholes.html">Чёрные дыры</a></li>
+    </ul>
+</nav>
+
+<header class="hero" style="min-height:60vh;">
+    <div class="hero-content">
+        <h1>🌌 ГАЛАКТИКИ И ТУМАННОСТИ</h1>
+        <p>
+            Погрузитесь в необъятные просторы Вселенной и исследуйте гигантские
+            звездные системы, содержащие миллиарды звёзд.
+        </p>
+    </div>
+</header>
+
+<section>
+
+    <h2 style="text-align:center;">🚀 Известные галактики</h2>
+
+    <div class="galaxy-grid">
+
+        <div class="galaxy-card">
+            <div class="galaxy-image">🌌</div>
+            <div class="galaxy-info">
+                <h3>Млечный Путь</h3>
+                <p>
+                    Наша родная спиральная галактика, содержащая более 100 миллиардов звёзд,
+                    включая Солнце.
+                </p>
+                <span class="galaxy-tag">Тип: Спиральная</span>
+            </div>
+        </div>
+
+        <div class="galaxy-card">
+            <div class="galaxy-image">🌀</div>
+            <div class="galaxy-info">
+                <h3>Андромеда</h3>
+                <p>
+                    Ближайшая к нам крупная галактика, которая через миллиарды лет
+                    столкнётся с Млечным Путём.
+                </p>
+                <span class="galaxy-tag">≈ 2,5 млн световых лет</span>
+            </div>
+        </div>
+
+        <div class="galaxy-card">
+            <div class="galaxy-image">✨</div>
+            <div class="galaxy-info">
+                <h3>Галактика Водоворот</h3>
+                <p>
+                    Одна из самых красивых спиральных галактик, известная своими
+                    ярко выраженными рукавами.
+                </p>
+                <span class="galaxy-tag">Объект M51</span>
+            </div>
+        </div>
+
+        <div class="galaxy-card">
+            <div class="galaxy-image">💫</div>
+            <div class="galaxy-info">
+                <h3>Сомбреро</h3>
+                <p>
+                    Необычная галактика с ярким центральным ядром и широкой полосой пыли,
+                    напоминающей мексиканскую шляпу.
+                </p>
+                <span class="galaxy-tag">Объект M104</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="facts-section">
+
+    <h2 style="text-align:center;">🌠 Великолепные туманности</h2>
+
+    <div class="facts-grid">
+
+        <div class="fact-card">
+            <div class="fact-icon">☁️</div>
+            <h3>Туманность Ориона</h3>
+            <p>
+                Один из самых активных регионов звездообразования,
+                видимый даже невооружённым глазом.
+            </p>
+        </div>
+
+        <div class="fact-card">
+            <div class="fact-icon">🦅</div>
+            <h3>Туманность Орёл</h3>
+            <p>
+                Здесь находятся знаменитые «Столпы Творения» —
+                гигантские облака газа и пыли.
+            </p>
+        </div>
+
+        <div class="fact-card">
+            <div class="fact-icon">🦀</div>
+            <h3>Крабовидная туманность</h3>
+            <p>
+                Остаток мощнейшего взрыва сверхновой, который наблюдали астрономы
+                почти тысячу лет назад.
+            </p>
+        </div>
+
+        <div class="fact-card">
+            <div class="fact-icon">🌹</div>
+            <h3>Туманность Розетка</h3>
+            <p>
+                Огромное облако космического газа диаметром более 100 световых лет.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="quote">
+
+    <div class="quote-box">
+        <h2>✨ Космический факт</h2>
+
+        <p id="factText">
+            По современным оценкам, только в наблюдаемой Вселенной существует более двух триллионов галактик.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>🌌 Universe X</h3>
+
+    <p>
+        Каждая галактика — это отдельный мир, наполненный миллиардами звёзд и тайнами космоса.
+    </p>
+
+    <p>
+        © 2026 Universe X Project
+    </p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

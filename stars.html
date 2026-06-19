@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Звёзды и созвездия | Universe X</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        .star-grid{
+            width:90%;
+            max-width:1500px;
+            margin:50px auto;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:30px;
+        }
+
+        .star-card{
+            background:rgba(255,255,255,.05);
+            border:1px solid rgba(100,180,255,.2);
+            border-radius:22px;
+            overflow:hidden;
+            backdrop-filter:blur(10px);
+            transition:.4s;
+        }
+
+        .star-card:hover{
+            transform:translateY(-10px) scale(1.02);
+            box-shadow:0 0 30px rgba(120,200,255,.4);
+        }
+
+        .star-image{
+            height:220px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:90px;
+            background:linear-gradient(135deg,#081120,#111c3f);
+        }
+
+        .star-info{
+            padding:25px;
+        }
+
+        .star-info h3{
+            color:#8fd8ff;
+            margin-bottom:12px;
+            font-size:30px;
+        }
+
+        .star-info p{
+            color:#ddd;
+            line-height:1.7;
+            margin:10px 0;
+        }
+
+        .star-badge{
+            display:inline-block;
+            margin-top:12px;
+            padding:8px 16px;
+            border-radius:20px;
+            background:rgba(143,216,255,.15);
+            color:#8fd8ff;
+            font-size:14px;
+        }
+
+        .constellation-section{
+            width:90%;
+            max-width:1300px;
+            margin:80px auto;
+        }
+
+        .constellation-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+            margin-top:30px;
+        }
+
+        .constellation-card{
+            background:rgba(255,255,255,.05);
+            border:1px solid rgba(255,255,255,.1);
+            border-radius:18px;
+            padding:25px;
+            text-align:center;
+            transition:.35s;
+        }
+
+        .constellation-card:hover{
+            transform:translateY(-5px);
+            box-shadow:0 0 20px rgba(255,255,255,.15);
+        }
+
+        .constellation-card .icon{
+            font-size:55px;
+            margin-bottom:15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<nav class="navbar">
+
+    <div class="logo">🌌 Universe X</div>
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="stars.html">Звёзды</a></li>
+        <li><a href="galaxies.html">Галактики</a></li>
+        <li><a href="blackholes.html">Чёрные дыры</a></li>
+    </ul>
+
+</nav>
+
+<header class="hero" style="min-height:60vh;">
+    <div class="hero-content">
+        <h1>⭐ ЗВЁЗДЫ И СОЗВЕЗДИЯ</h1>
+        <p>
+            Исследуйте самые яркие звёзды нашей галактики и откройте тайны ночного неба.
+        </p>
+    </div>
+</header>
+
+<section>
+
+    <h2 style="text-align:center;">✨ Самые известные звёзды</h2>
+
+    <div class="star-grid">
+
+        <div class="star-card">
+            <div class="star-image">☀️</div>
+            <div class="star-info">
+                <h3>Солнце</h3>
+                <p>
+                    Центральная звезда нашей Солнечной системы, вокруг которой
+                    обращаются все планеты.
+                </p>
+                <span class="star-badge">Возраст: ~4,6 млрд лет</span>
+            </div>
+        </div>
+
+        <div class="star-card">
+            <div class="star-image">🔵</div>
+            <div class="star-info">
+                <h3>Сириус</h3>
+                <p>
+                    Самая яркая звезда ночного неба, расположенная в созвездии Большого Пса.
+                </p>
+                <span class="star-badge">Расстояние: 8,6 световых лет</span>
+            </div>
+        </div>
+
+        <div class="star-card">
+            <div class="star-image">🔴</div>
+            <div class="star-info">
+                <h3>Бетельгейзе</h3>
+                <p>
+                    Огромный красный сверхгигант в созвездии Ориона, который может
+                    однажды стать сверхновой.
+                </p>
+                <span class="star-badge">Тип: Красный сверхгигант</span>
+            </div>
+        </div>
+
+        <div class="star-card">
+            <div class="star-image">💙</div>
+            <div class="star-info">
+                <h3>Ригель</h3>
+                <p>
+                    Голубой сверхгигант и одна из самых ярких звёзд созвездия Ориона.
+                </p>
+                <span class="star-badge">Очень высокая светимость</span>
+            </div>
+        </div>
+
+        <div class="star-card">
+            <div class="star-image">🌟</div>
+            <div class="star-info">
+                <h3>Полярная звезда</h3>
+                <p>
+                    Находится почти точно над Северным полюсом Земли и помогает
+                    ориентироваться путешественникам.
+                </p>
+                <span class="star-badge">Созвездие: Малая Медведица</span>
+            </div>
+        </div>
+
+        <div class="star-card">
+            <div class="star-image">✨</div>
+            <div class="star-info">
+                <h3>Вега</h3>
+                <p>
+                    Одна из самых изученных звёзд, входящая в знаменитый Летний треугольник.
+                </p>
+                <span class="star-badge">Расстояние: 25 световых лет</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="constellation-section">
+
+    <h2 style="text-align:center;">🌠 Известные созвездия</h2>
+
+    <div class="constellation-grid">
+
+        <div class="constellation-card">
+            <div class="icon">🏹</div>
+            <h3>Орион</h3>
+            <p>Одно из самых узнаваемых зимних созвездий.</p>
+        </div>
+
+        <div class="constellation-card">
+            <div class="icon">🐻</div>
+            <h3>Большая Медведица</h3>
+            <p>Созвездие, содержащее знаменитый «Большой Ковш».</p>
+        </div>
+
+        <div class="constellation-card">
+            <div class="icon">🧭</div>
+            <h3>Малая Медведица</h3>
+            <p>Именно здесь находится Полярная звезда.</p>
+        </div>
+
+        <div class="constellation-card">
+            <div class="icon">🦂</div>
+            <h3>Скорпион</h3>
+            <p>Яркое летнее созвездие южного неба.</p>
+        </div>
+
+        <div class="constellation-card">
+            <div class="icon">🦢</div>
+            <h3>Лебедь</h3>
+            <p>Красивое созвездие, расположенное вдоль Млечного Пути.</p>
+        </div>
+
+        <div class="constellation-card">
+            <div class="icon">🦁</div>
+            <h3>Лев</h3>
+            <p>Одно из двенадцати зодиакальных созвездий.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="quote">
+
+    <div class="quote-box">
+        <h2>🌌 Космический факт</h2>
+
+        <p id="factText">
+            В ясную безлунную ночь человек может увидеть невооружённым глазом около 6000 звёзд.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>🌌 Universe X</h3>
+
+    <p>
+        Каждая звезда — это далёкое солнце, вокруг которого могут существовать свои миры.
+    </p>
+
+    <p>
+        © 2026 Universe X Project
+    </p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

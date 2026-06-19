@@ -1,0 +1,346 @@
+/* ==========================
+   Universe X - Global Styles
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(180deg,#030712,#071329,#0b1830);
+    color:#fff;
+    overflow-x:hidden;
+    min-height:100vh;
+    position:relative;
+}
+
+/* ==========================
+   Animated Star Background
+========================== */
+
+#stars{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    background:
+        radial-gradient(circle at 15% 25%, rgba(255,255,255,.9) 1px, transparent 2px),
+        radial-gradient(circle at 80% 20%, rgba(255,255,255,.8) 1px, transparent 2px),
+        radial-gradient(circle at 40% 80%, rgba(255,255,255,.8) 1px, transparent 2px),
+        radial-gradient(circle at 60% 60%, rgba(255,255,255,.7) 1px, transparent 2px),
+        radial-gradient(circle at 25% 70%, rgba(255,255,255,.9) 1px, transparent 2px),
+        radial-gradient(circle at 90% 75%, rgba(255,255,255,.7) 1px, transparent 2px),
+        radial-gradient(circle at 70% 45%, rgba(255,255,255,.8) 1px, transparent 2px);
+    background-size:300px 300px;
+    animation:moveStars 120s linear infinite;
+}
+
+#stars::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(circle at 30% 30%, rgba(120,180,255,.18), transparent 45%),
+        radial-gradient(circle at 70% 70%, rgba(160,100,255,.12), transparent 50%);
+}
+
+@keyframes moveStars{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-300px);
+    }
+}
+
+/* ==========================
+   Navigation
+========================== */
+
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(5,10,20,.7);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo{
+    font-family:'Orbitron',sans-serif;
+    font-size:28px;
+    font-weight:700;
+    color:#7fdfff;
+    text-shadow:0 0 15px rgba(127,223,255,.7);
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    gap:28px;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#7fdfff;
+    text-shadow:0 0 10px #7fdfff;
+}
+
+/* ==========================
+   Hero Section
+========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-family:'Orbitron',sans-serif;
+    font-size:64px;
+    margin-bottom:25px;
+    letter-spacing:3px;
+    text-shadow:0 0 25px rgba(100,220,255,.6);
+}
+
+.hero p{
+    font-size:20px;
+    color:#d7e7ff;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.btn{
+    display:inline-block;
+    padding:15px 34px;
+    background:linear-gradient(45deg,#34bfff,#7f6cff);
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.35s;
+    box-shadow:0 0 20px rgba(100,180,255,.4);
+}
+
+.btn:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 0 30px rgba(100,220,255,.7);
+}
+
+/* ==========================
+   General Sections
+========================== */
+
+section{
+    padding:60px 0;
+}
+
+section h2{
+    text-align:center;
+    font-family:'Orbitron',sans-serif;
+    font-size:42px;
+    margin-bottom:40px;
+    color:#8fd8ff;
+    text-shadow:0 0 18px rgba(120,220,255,.35);
+}
+
+/* ==========================
+   Cards
+========================== */
+
+.cards{
+    width:90%;
+    max-width:1400px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    backdrop-filter:blur(8px);
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(120,200,255,.25);
+}
+
+.card .icon{
+    font-size:60px;
+    margin-bottom:18px;
+}
+
+.card h3{
+    color:#8fd8ff;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.card p{
+    color:#ddd;
+    line-height:1.7;
+}
+
+/* ==========================
+   Quote Section
+========================== */
+
+.quote{
+    display:flex;
+    justify-content:center;
+    padding:60px 20px;
+}
+
+.quote-box{
+    max-width:900px;
+    width:100%;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    backdrop-filter:blur(8px);
+}
+
+.quote-box h2{
+    margin-bottom:18px;
+}
+
+.quote-box p{
+    color:#ddd;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+    margin-top:50px;
+    padding:35px 20px;
+    text-align:center;
+    background:rgba(5,10,20,.7);
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer h3{
+    color:#8fd8ff;
+    font-family:'Orbitron',sans-serif;
+    margin-bottom:10px;
+}
+
+footer p{
+    color:#bbb;
+    margin:6px 0;
+}
+
+/* ==========================
+   Scrollbar
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#030712;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(#4ecbff,#7f6cff);
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:linear-gradient(#7f6cff,#4ecbff);
+}
+
+/* ==========================
+   Responsive Design
+========================== */
+
+@media (max-width: 900px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    section h2{
+        font-size:32px;
+    }
+
+}
+
+@media (max-width: 600px){
+
+    .hero h1{
+        font-size:32px;
+        letter-spacing:1px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .logo{
+        font-size:22px;
+    }
+
+    .btn{
+        padding:12px 25px;
+        font-size:15px;
+    }
+
+}

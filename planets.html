@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Планеты | Universe X</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        .planet-grid{
+            width:90%;
+            max-width:1500px;
+            margin:50px auto;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:30px;
+        }
+
+        .planet-card{
+            background:rgba(255,255,255,.05);
+            border:1px solid rgba(120,180,255,.2);
+            border-radius:22px;
+            overflow:hidden;
+            backdrop-filter:blur(10px);
+            transition:.4s;
+        }
+
+        .planet-card:hover{
+            transform:translateY(-8px) scale(1.02);
+            box-shadow:0 0 25px rgba(100,180,255,.4);
+        }
+
+        .planet-image{
+            height:220px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:85px;
+            background:linear-gradient(135deg,#111,#1b1b3d);
+        }
+
+        .planet-info{
+            padding:25px;
+        }
+
+        .planet-info h3{
+            color:#87cefa;
+            margin-bottom:12px;
+            font-size:30px;
+        }
+
+        .planet-info p{
+            color:#ddd;
+            line-height:1.7;
+            margin:8px 0;
+        }
+
+        .planet-tag{
+            display:inline-block;
+            margin-top:15px;
+            padding:8px 16px;
+            border-radius:20px;
+            background:rgba(135,206,250,.15);
+            color:#87cefa;
+            font-size:14px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div id="stars"></div>
+
+<nav class="navbar">
+    <div class="logo">🌌 Universe X</div>
+
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="stars.html">Звёзды</a></li>
+        <li><a href="galaxies.html">Галактики</a></li>
+        <li><a href="blackholes.html">Чёрные дыры</a></li>
+    </ul>
+</nav>
+
+<header class="hero" style="min-height:60vh;">
+    <div class="hero-content">
+        <h1>🪐 ПЛАНЕТЫ СОЛНЕЧНОЙ СИСТЕМЫ</h1>
+        <p>
+            Исследуйте восемь удивительных миров, вращающихся вокруг нашего Солнца.
+        </p>
+    </div>
+</header>
+
+<section>
+
+    <h2 style="text-align:center;">🚀 Космическая энциклопедия</h2>
+
+    <div class="planet-grid">
+
+        <div class="planet-card">
+            <div class="planet-image">☀️</div>
+            <div class="planet-info">
+                <h3>Меркурий</h3>
+                <p>Ближайшая к Солнцу планета и самая маленькая в Солнечной системе.</p>
+                <span class="planet-tag">Температура: до +430°C</span>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <div class="planet-image">🟡</div>
+            <div class="planet-info">
+                <h3>Венера</h3>
+                <p>Самая горячая планета благодаря плотной атмосфере из углекислого газа.</p>
+                <span class="planet-tag">Температура: около +465°C</span>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <div class="planet-image">🌍</div>
+            <div class="planet-info">
+                <h3>Земля</h3>
+                <p>Единственная известная планета, на которой существует жизнь.</p>
+                <span class="planet-tag">Возраст: ~4,54 млрд лет</span>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <div class="planet-image">🔴</div>
+            <div class="planet-info">
+                <h3>Марс</h3>
+                <p>Красная планета, на которой находятся самые высокие вулканы Солнечной системы.</p>
+                <span class="planet-tag">Спутники: Фобос и Деймос</span>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <div class="planet-image">🟤</div>
+            <div class="planet-info">
+                <h3>Юпитер</h3>
+                <p>Крупнейшая планета Солнечной системы и настоящий газовый гигант.</p>
+                <span class="planet-tag">95 известных спутников</span>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <div class="planet-image">💍</div>
+            <div class="planet-info">
+                <h3>Сатурн</h3>
+                <p>Самая узнаваемая планета благодаря своим великолепным кольцам.</p>
+                <span class="planet-tag">Самые яркие кольца</span>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <div class="planet-image">🔵</div>
+            <div class="planet-info">
+                <h3>Уран</h3>
+                <p>Ледяной гигант, который вращается почти «лёжа на боку».</p>
+                <span class="planet-tag">Наклон оси: 98°</span>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <div class="planet-image">🌊</div>
+            <div class="planet-info">
+                <h3>Нептун</h3>
+                <p>Самая далёкая планета Солнечной системы с мощнейшими ветрами.</p>
+                <span class="planet-tag">Скорость ветра: до 2100 км/ч</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="quote">
+    <div class="quote-box">
+        <h2>🌠 Космический факт</h2>
+        <p id="factText">
+            Если бы Юпитер был примерно в 80 раз массивнее, он мог бы стать звездой.
+        </p>
+    </div>
+</section>
+
+<footer>
+
+    <h3>🌌 Universe X</h3>
+
+    <p>
+        Космос огромен, и каждая планета хранит свои тайны.
+    </p>
+
+    <p>
+        © 2026 Universe X Project
+    </p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
